@@ -20,7 +20,7 @@
     "photo-gallery"
   ],
   "bin": {
-    "galleries-pics-mcp": "./dist/cli.js"
+    "galleries-pics-mcp": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
