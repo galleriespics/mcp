@@ -12,10 +12,10 @@ if (argv.includes("-v") || argv.includes("--version")) {
 if (argv.includes("-h") || argv.includes("--help")) {
   process.stdout.write(
     [
-      "@galleries-pics/mcp — Conector MCP oficial do Galleries.pics",
+      "@galleriespics/mcp — Conector MCP oficial do Galleries.pics",
       "",
       "Uso:",
-      "  GALLERIES_MCP_TOKEN=gp_mcp_... npx -y @galleries-pics/mcp",
+      "  GALLERIES_MCP_TOKEN=gp_mcp_... npx -y @galleriespics/mcp",
       "",
       "Variáveis de ambiente:",
       "  GALLERIES_MCP_TOKEN   Token MCP gerado em Configurações > IA / MCP (obrigatório)",

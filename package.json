@@ -1,5 +1,5 @@
 {
-  "name": "@galleries-pics/mcp",
+  "name": "@galleriespics/mcp",
   "version": "1.0.0",
   "description": "Official Galleries.pics MCP server with zero-RAM streaming photo upload from local folders.",
   "type": "module",

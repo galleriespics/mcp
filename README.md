@@ -1,4 +1,4 @@
-# `@galleries-pics/mcp`
+# `@galleriespics/mcp`
 
 Conector MCP oficial do **Galleries.pics** para Claude Desktop, Cursor, Windsurf e Antigravity com **upload direto de pastas locais** via streaming seguro (zero RAM).
 
@@ -16,7 +16,7 @@ Conector MCP oficial do **Galleries.pics** para Claude Desktop, Cursor, Windsurf
   "mcpServers": {
     "galleries-pics": {
       "command": "npx",
-      "args": ["-y", "@galleries-pics/mcp"],
+      "args": ["-y", "@galleriespics/mcp"],
       "env": {
         "GALLERIES_MCP_TOKEN": "gp_mcp_seu_token_aqui"
       }

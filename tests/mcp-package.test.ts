@@ -47,7 +47,7 @@ function makeMinimalPng(width = 800, height = 600): Buffer {
   return buf;
 }
 
-describe("@galleries-pics/mcp security & magic bytes", () => {
+describe("@galleriespics/mcp security & magic bytes", () => {
   it("detects real image magic bytes and rejects spoofed text files", () => {
     assert.equal(detectImageMimeFromMagicBytes(makeMinimalJpeg()), "image/jpeg");
     assert.equal(detectImageMimeFromMagicBytes(makeMinimalPng()), "image/png");
@@ -143,7 +143,7 @@ describe("@galleries-pics/mcp security & magic bytes", () => {
   });
 });
 
-describe("@galleries-pics/mcp scanner & streaming uploader", () => {
+describe("@galleriespics/mcp scanner & streaming uploader", () => {
   it("scans only valid images and ignores .env, txt, and spoofed .jpg", async () => {
     const tmp = await fs.mkdtemp(path.join(os.tmpdir(), "gp-mcp-scan-"));
     try {
@@ -255,7 +255,7 @@ describe("@galleries-pics/mcp scanner & streaming uploader", () => {
   });
 });
 
-describe("@galleries-pics/mcp stdio JSON-RPC handler", () => {
+describe("@galleriespics/mcp stdio JSON-RPC handler", () => {
   it("merges local upload tools with remote tools and hides raw presign/confirm", async () => {
     const mockRemote: RemoteMcpClient = {
       async listTools() {
