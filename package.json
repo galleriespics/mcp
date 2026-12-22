@@ -1,0 +1,51 @@
+{
+  "name": "@galleries-pics/mcp",
+  "version": "1.0.0",
+  "description": "Official Galleries.pics MCP server with zero-RAM streaming photo upload from local folders.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://galleries.pics",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/galleriespics/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/galleriespics/mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "galleries-pics",
+    "photography",
+    "photo-gallery"
+  ],
+  "bin": {
+    "galleries-pics-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit --pretty false",
+    "build": "tsc -p tsconfig.build.json && node --input-type=module -e \"import fs from 'node:fs'; try { fs.chmodSync('dist/cli.js', 0o755); } catch {}\"",
+    "test": "node --test tests/*.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
